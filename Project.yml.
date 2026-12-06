@@ -1,0 +1,21 @@
+name: LeonTapStyle
+options:
+  bundleIdPrefix: com.leontap
+  deploymentTarget:
+    iOS: "15.0"
+
+targets:
+  LeonTapStyle:
+    type: application
+    platform: iOS
+    sources:
+      - path: .
+        excludes:
+          - README.txt
+          - project.yml
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.leontap.style
+        PRODUCT_NAME: LeonTapStyle
+        SWIFT_VERSION: "5.0"
+        TARGETED_DEVICE_FAMILY: "1,2"
